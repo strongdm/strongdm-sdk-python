@@ -482,6 +482,7 @@ class Permission:
 class QueryCategory:
     KUBERNETES = "k8s"
     DATASOURCES = "queries"
+    LLM = "llm"
     RDP = "rdp"
     SSH = "ssh"
     WEB = "web"
